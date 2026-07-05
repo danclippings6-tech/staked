@@ -1,0 +1,25 @@
+STAKED - HOW TO OPEN ON YOUR PHONE
+==================================
+
+That error (0x800700e8) happens when Cursor tries to launch the server.
+Ignore Cursor. Use File Explorer instead.
+
+EASIEST - double-click ONE of these in File Explorer:
+  C:\Users\Eagle\proof-v2\START-STAKED.vbs   (try this first)
+  C:\Users\Eagle\proof-v2\START-STAKED.bat
+
+Do NOT open these in Notepad.
+Do NOT run from Cursor's terminal if it fails.
+
+OR press Win+R, paste this, press Enter:
+  cmd /k "cd /d C:\Users\Eagle\proof-v2 && START-STAKED.bat"
+
+THEN ON YOUR PHONE:
+  1. Force-quit Expo Go
+  2. Delete all old Staked entries
+  3. Scan QR from the black PC window
+  4. Wait 2-3 minutes on "Opening project"
+
+Manual URL (only if QR fails):
+  In Expo Go -> Enter URL manually
+  Copy the exp:// line from the black window (not Notepad)
